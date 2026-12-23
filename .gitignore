@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+report.json
+*.csv
+bc-recon.log
